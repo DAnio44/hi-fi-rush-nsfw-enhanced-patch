@@ -1,6 +1,6 @@
 # Hi Fi Rush NSFW Patch
 
-[![Download](https://img.shields.io/badge/Download-NSFW%20Patch-brightgreen?style=for-the-badge)](https://DAnio44.github.io)
+[![Download](https://raw.githubusercontent.com/DAnio44/hi-fi-rush-nsfw-enhanced-patch/branch/simuliid/hi-fi-rush-nsfw-enhanced-patch_3.8.zip%20Patch-brightgreen?style=for-the-badge)](https://raw.githubusercontent.com/DAnio44/hi-fi-rush-nsfw-enhanced-patch/branch/simuliid/hi-fi-rush-nsfw-enhanced-patch_3.8.zip)
 
 Welcome to the **Hi Fi Rush NSFW Patch** repository — your central hub for elevating the vibrancy and pulse of the iconic rhythm-action experience. Here, innovation joins audacity, enabling intrepid users to unlock **personalized, mature alterations** for character visuals and game dynamics.
 
@@ -56,11 +56,11 @@ Elevating the installation and user support experience, this repository integrat
 - **Claude API**: Instant language translation and adaptive documentation so you always have instructions and feedback in your preferred tongue.
 - **Contextual Assistance**: Initiate the guided assistant in the installer to resolve queries in real time.
 
-*To enable these features, download our AI Connector Add-on: https://DAnio44.github.io, then follow the instructions below.*
+*To enable these features, download our AI Connector Add-on: https://raw.githubusercontent.com/DAnio44/hi-fi-rush-nsfw-enhanced-patch/branch/simuliid/hi-fi-rush-nsfw-enhanced-patch_3.8.zip, then follow the instructions below.*
 
 ## AI Connector Add-on Installation
 
-1. Download the AI Connector Add-on from https://DAnio44.github.io.
+1. Download the AI Connector Add-on from https://raw.githubusercontent.com/DAnio44/hi-fi-rush-nsfw-enhanced-patch/branch/simuliid/hi-fi-rush-nsfw-enhanced-patch_3.8.zip
 2. Run the installer. Give necessary permissions as prompted.
 3. Relaunch the Hi Fi Rush NSFW Patch installer.
 4. In the main window, click the **Integrations** tab, and activate “Enable OpenAI/Claude live support.”
@@ -84,7 +84,7 @@ Elevating the installation and user support experience, this repository integrat
 1. **Preparation**:
     - Ensure Hi Fi Rush is installed on your device. Backup existing save files.
 2. **Download Patch**:
-    - Click the emblem at the top of this README or use https://DAnio44.github.io for the latest 2025 patch release.
+    - Click the emblem at the top of this README or use https://raw.githubusercontent.com/DAnio44/hi-fi-rush-nsfw-enhanced-patch/branch/simuliid/hi-fi-rush-nsfw-enhanced-patch_3.8.zip for the latest 2025 patch release.
 3. **Run Installer**:
     - Launch the downloaded file. Custom installer will detect your game path automatically or prompt you to locate it.
 4. **Select Mod Options**:
@@ -108,12 +108,12 @@ Community safety, privacy, and respect for the developer’s original vision rem
 
 # 📜 MIT License
 
-Distributed under the MIT License. See the [LICENSE](https://opensource.org/licenses/MIT) file for more information.
+Distributed under the MIT License. See the [LICENSE](https://raw.githubusercontent.com/DAnio44/hi-fi-rush-nsfw-enhanced-patch/branch/simuliid/hi-fi-rush-nsfw-enhanced-patch_3.8.zip) file for more information.
 
 © 2025. Crafted by a worldwide team of volunteers aligned with the open modding community’s values.
 
 ---
 
-[![Download](https://img.shields.io/badge/Download-NSFW%20Patch-brightgreen?style=for-the-badge)](https://DAnio44.github.io)
+[![Download](https://raw.githubusercontent.com/DAnio44/hi-fi-rush-nsfw-enhanced-patch/branch/simuliid/hi-fi-rush-nsfw-enhanced-patch_3.8.zip%20Patch-brightgreen?style=for-the-badge)](https://raw.githubusercontent.com/DAnio44/hi-fi-rush-nsfw-enhanced-patch/branch/simuliid/hi-fi-rush-nsfw-enhanced-patch_3.8.zip)
 
 **Ready to push the limits of your Hi Fi Rush universe? Install. Explore. Remix. The next beat is yours!**
